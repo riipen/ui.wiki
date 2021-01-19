@@ -12,6 +12,7 @@ Describe blocks are methods used for grouping any number of tests, which are run
 
 The format of a describe block is as follows:
 
+```
 describe("name of describe block test", () => {
     it("name of it test", () => {
         test body
@@ -23,6 +24,7 @@ describe("name of describe block test", () => {
         test body
     });
 });
+```
 
 
 ### it Blocks
