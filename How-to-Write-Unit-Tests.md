@@ -11,6 +11,10 @@ Naming conventions are important for how the tests are organized. Below are desc
 ### describe Blocks
 
 
+The format of a describe block is as follows:
+
+describe("name of describe block test", () => {})
+
 
 ### it Blocks
 
