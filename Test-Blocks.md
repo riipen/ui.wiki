@@ -1,8 +1,8 @@
-Naming conventions are important for how the tests are organized. Below are descriptions of the different test block types:
+Code block types are important for how the tests are organized. Below are descriptions of the different test block types:
 
 ### Describe Blocks
 
-Describe blocks are methods used for grouping any number of tests, which are run via `it` or `test` methods. 
+`describe` blocks are methods used for grouping any number of tests, which are run via `it` or `test` methods. 
 
 The format of a describe block is as follows:
 ```javascript
