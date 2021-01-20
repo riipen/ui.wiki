@@ -1,5 +1,5 @@
 ## Good formatting
-Use the assemble, act, assert pattern for writing good tests. Try to have each test assemble for itself and avoid unnecessary abstractions.
+Use the [assemble, act, assert pattern](http://wiki.c2.com/?ArrangeActAssert) pattern for writing good tests. Try to have each test assemble for itself and avoid unnecessary abstractions.
 
 We only use `mount` for our tests, no `shallow` rendering.
 
