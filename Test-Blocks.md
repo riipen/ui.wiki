@@ -40,7 +40,7 @@ it('invokes onClick handler when clicked', () => {
   const handler = jest.fn();
 
   const wrapper = mount(<Chip onClick={handler} />);
-  wrapper.find("Chip").simulate("click");
+  wrapper.find('Chip').simulate('click');
 
   expect(handler).toHaveBeenCalledTimes(1);
 });
