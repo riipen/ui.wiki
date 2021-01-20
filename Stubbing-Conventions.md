@@ -1,11 +1,24 @@
-Stubbing, or stub testing, is used to create a stand-in object of what you are testing. The stub only mocks the behaviour, not the entire object. They are used when you can't or don't want to involve the real data associated with an object.
+Stubbing, or stub testing, is used to create a stand-in object of what you are testing. The stub only mocks the behaviour, not the entire object. 
 
-import Chip from "./Chip"
+Common use scenarios:
+- avoiding using the real data associated with an object
+- forcing a method to throw an error in order to test error handling
+- prevent a specific method from being called directly
 
+
+The example below uses [`Sinon.JS`](https://sinonjs.org/releases/latest/stubs/) stub API:
 ```
-describe("Example describe block", function() {
+import React from "react";
+import { render } from "@testing-library/react";
+import "jest-dom/extend-expect";
+
+import sinon from "sinon";
+import * as ToStubComponent from "./to-stub-component";
+import { App } from "./app";
+
+describe("Sinon stub", function() {
   beforeAll(function() {
-    Chip.stub(ToStubComponent, "default").returns(<div>A stub</div>);
+    sinon.stub(ToStubComponent, "default").returns(<div>A stub</div>);
   });
 
   it("basic React components", function() {
