@@ -19,4 +19,12 @@ describe("test block", () => {
   });
 ```
 
+### after and afterEach()
+
+Similar to the before functions, after and afterEach are run after the tests to help with any 'take down' requirements.
+
+### beforeAll() and afterAll()
+
+These functions are run once per class, either before or after all tests are executed.
+
 
