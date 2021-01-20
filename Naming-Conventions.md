@@ -3,6 +3,7 @@ Name the test file `Component.test.jsx`, which lives right beside the `Component
 
 # Describe. 
 All tests for a single component should live inside a `describe` block, named by the component that it is testing. This can then be broken down into smaller sections. There should be a smaller `describe` section for each prop, event, and any other features.
+
 ```js
 describe("<Chip>", () => {
     // all tests for the Chip component are in here
@@ -19,7 +20,7 @@ describe("<Chip>", () => {
 ```
 
 # It.
-Use third person in the present tense. Each `it` block should address one affect or behaviour. Name each `it` block by the behaviour that it asserts with a declarative statement.
+Use third person in the present tense. Each `it` block should address one affect or behaviour under a certain scenario or condition. Name each `it` block by the behaviour that it asserts with a declarative statement.
 ### `it` blocks should be declarative. 
 ```js
 // Bad example: 
@@ -28,4 +29,10 @@ it('should return the summary', () => {});
 it('returns the summary', () => {});
 ```
 
-
+When two tests are inverses of each other, the naming should reflect that. We want tests to look like:
+* Does it work given a good value
+* Does it work given a bad value
+```js
+it("sets color class name with a valid color", () => {});
+it("gives an error when given an invalid color", () => {});
+```
