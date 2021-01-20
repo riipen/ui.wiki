@@ -1,6 +1,6 @@
 ### [Home](https://github.com/riipen/ui/wiki)
 
-### [Unit Tests](https://github.com/riipen/ui/wiki/Unit-Tests)
+### [Unit Tests]
 
 * [Example](https://github.com/riipen/ui/wiki/Example)
 * [Naming Conventions](https://github.com/riipen/ui/wiki/Naming-Conventions)
