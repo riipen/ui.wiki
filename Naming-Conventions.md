@@ -6,16 +6,12 @@ All tests for a single component should live inside a `describe` block, named by
 
 ```js
 describe('<Chip>', () => {
-    // all tests for the Chip component are in here
-    describe('color prop', () => {
-        it("sets color class name with a valid color", () => {});
+  // all tests for the Chip component are in here
+  describe('color prop', () => {
+    it('sets color class name with a valid color', () => {});
 
-        it('gives an error when given an invalid color', () => {});
-    });
-
-    describe('onClick prop', () => {
-        it('invokes onClick handler when clicked', () => {});
-    });
+    it('gives an error when given an invalid color', () => {});
+  });
 });
 ```
 ### !!! TBD do we want this... [kent](https://kentcdodds.com/blog/avoid-nesting-when-youre-testing) doesnt like this
