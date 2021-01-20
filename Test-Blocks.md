@@ -8,13 +8,13 @@ The format of a describe block is as follows:
 
 ```
 describe("name of describe block test", () => {
-    it("name of it test", () => {
+    it("name of it block test", () => {
         test body
     });
-     it("name of it test", () => {
+     it("name of it block test", () => {
         test body
     });
-     it("name of it test", () => {
+     it("name of it block test", () => {
         test body
     });
 });
