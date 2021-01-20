@@ -5,8 +5,6 @@
 * Other interactive features
 * Expected errors given something illegal
 
-We only use `mount` for our tests, no `shallow` rendering.
-
 
 # What we don't unit test
 * Implementation details that don't affect user functionality
@@ -14,3 +12,5 @@ We only use `mount` for our tests, no `shallow` rendering.
 
 # Good formatting
 Use the assemble, act, assert pattern for writing good tests.
+
+We only use `mount` for our tests, no `shallow` rendering.
