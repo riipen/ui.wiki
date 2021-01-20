@@ -7,7 +7,7 @@ Common use scenarios:
 
 
 The example below uses [`Sinon.JS`](https://sinonjs.org/releases/latest/stubs/) stub API:
-```
+```javascript
 import React from "react";
 import { render } from "@testing-library/react";
 import "jest-dom/extend-expect";
