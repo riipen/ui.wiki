@@ -1,7 +1,7 @@
-## File names.
+## File names
 Name the test file `Component.test.jsx`, which lives in the same folder, right beside the `Component.jsx` file that it is testing.
 
-## Describe. 
+## Describe
 All tests for a single component should live inside a `describe` block, named by the component that it is testing. This can then be broken down into smaller sections. There should be a smaller `describe` section for each prop, event, and any other features.
 
 ```js
@@ -18,14 +18,14 @@ describe("<Chip>", () => {
     });
 });
 ```
-## !!! do we want this... kent doesnt like this
+## !!! TBD do we want this... [kent](https://kentcdodds.com/blog/avoid-nesting-when-youre-testing) doesnt like this
 If there are many tests under a particular scenario, `describe` blocks can also help group them together. A typical name for these `describe` blocks may look like "when there is ..." or "when something is ..." and right after these blocks, there may often be an inverse case "when there is not ..." or "when something is not ..."
 ```js
 describe("when something is ...", () => {});
 describe("when something is not ...", () => {});
 ```
 
-## It.
+## It
 Use third person in the present tense. Each `it` block should address one affect or behaviour under a certain scenario or condition. Name each `it` block by the behaviour that it asserts with a declarative statement.
 ### `it` blocks should be declarative. 
 ```js
