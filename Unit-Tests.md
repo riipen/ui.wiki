@@ -10,7 +10,3 @@
 * Implementation details that don't affect user functionality
 * Things that we didn't create, like anything third-party
 
-# Good formatting
-Use the assemble, act, assert pattern for writing good tests.
-
-We only use `mount` for our tests, no `shallow` rendering.
