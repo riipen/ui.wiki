@@ -2,10 +2,9 @@ Naming conventions are important for how the tests are organized. Below are desc
 
 ### describe Blocks
 
-Describe blocks are methods used for grouping any number of tests, which are run via **it** or **test** methods. Tests should be grouped when they are related to a common testing purpose. For example, if 3 **it** tests are done to test the functionality of a mouse click event, then those 3 it methods should be grouped in a describe block. 
+Describe blocks are methods used for grouping any number of tests, which are run via **it** or **test** methods. 
 
 The format of a describe block is as follows:
-
 ```
 describe("name of describe block test", () => {
     it("name of it block test", () => {
