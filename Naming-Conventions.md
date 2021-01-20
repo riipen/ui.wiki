@@ -1,5 +1,5 @@
 # File names.
-Name the test file `component.test.jsx`, which lives right beside the `component.jsx` file that it is testing.
+Name the test file `Component.test.jsx`, which lives right beside the `Component.jsx` file that it is testing.
 
 # Describe. 
 All tests for a single component should live inside a `describe` block. This can then be broken down into smaller sections.
