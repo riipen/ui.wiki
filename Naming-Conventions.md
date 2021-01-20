@@ -5,20 +5,20 @@ Name the test file `Component.test.jsx`, which lives in the same folder, right b
 All tests for a single component should live inside a `describe` block, named by the component that it is testing. This can then be broken down into smaller sections. There should be a smaller `describe` section for each prop, event, and any other features.
 
 ```js
-describe("<Chip>", () => {
+describe('<Chip>', () => {
     // all tests for the Chip component are in here
-    describe("color prop", () => {
+    describe('color prop', () => {
         it("sets color class name with a valid color", () => {});
 
-        it("gives an error when given an invalid color", () => {});
+        it('gives an error when given an invalid color', () => {});
     });
 
-    describe("onClick prop", () => {
-        it("invokes onClick handler when clicked", () => {});
+    describe('onClick prop', () => {
+        it('invokes onClick handler when clicked', () => {});
     });
 });
 ```
-## !!! TBD do we want this... [kent](https://kentcdodds.com/blog/avoid-nesting-when-youre-testing) doesnt like this
+### !!! TBD do we want this... [kent](https://kentcdodds.com/blog/avoid-nesting-when-youre-testing) doesnt like this
 If there are many tests under a particular scenario, `describe` blocks can also help group them together. A typical name for these `describe` blocks may look like "when there is ..." or "when something is ..." and right after these blocks, there may often be an inverse case "when there is not ..." or "when something is not ..."
 ```js
 describe("when something is ...", () => {});
