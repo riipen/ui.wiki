@@ -1,7 +1,7 @@
 ## Good formatting
 Use the [arrange, act, assert pattern](http://wiki.c2.com/?ArrangeActAssert) pattern for writing good tests. Try to have each test assemble for itself and avoid unnecessary abstractions.
 
-We only use `mount` for our tests, no `shallow` rendering.
+We only use `mount` for our tests, no `shallow` rendering. Kent explains where [here](https://kentcdodds.com/blog/why-i-never-use-shallow-rendering) and we agree.
 
 
 ## An example that tests the Chip component
