@@ -22,54 +22,30 @@ describe("name of describe block test", () => {
 
 
 ### it Blocks
-Structure `it` blocks by following these conventions: 
+
+An it block is a test case. Structure `it` blocks by following these conventions, where each step is separated by one blank line: 
 1. Test setup all together
 2. Test action(s) all together
 3. Test assertions all together
 
 ```
 // bad example
-it("sets correct default props", () => {
-    const wrapper = mount(<Chip />);
-    const defaultProps = new Chip().type.defaultProps;
-    defaultProps.classes.push("riipen-chip", "riipen");
-    expect(
-      wrapper
-        .find("Chip")
-        .props()
-        .classes.sort()
-    ).toEqual(defaultProps.classes.sort());
-
-    const component = wrapper.find("Chip").childAt(0);
-    expect(component.name()).toEqual("div");
-    expect(component.hasClass(defaultProps.color)).toEqual(true);
-    expect(component.hasClass("disabled")).toEqual(false);
-    expect(component.hasClass("hover")).toEqual(false);
-    expect(component.hasClass(defaultProps.size)).toEqual(true);
-    expect(component.hasClass(defaultProps.variant)).toEqual(true);
-    expect(component.childAt(0).name()).toEqual("span");
-
-    expect(toJson(wrapper)).toMatchSnapshot();
-});
+it("invokes onClick handler when clicked", () => {
+      const handler = jest.fn();
+      const wrapper = mount(<Chip onClick={handler} />);
+      wrapper.find("Chip").simulate("click");
+      expect(handler).toHaveBeenCalledTimes(1);
+    });
 
 // good example
-it("sets correct default props", () => {
-    const defaultProps = new Chip().type.defaultProps;
-    defaultProps.classes.push("riipen-chip", "riipen");
+it("invokes onClick handler when clicked", () => {
+      const handler = jest.fn();
 
-    const wrapper = mount(<Chip />);
+      const wrapper = mount(<Chip onClick={handler} />);
 
-    const component = wrapper.find("Chip").childAt(0);
-    expect(component.name()).toEqual("div");
-    expect(component.hasClass(defaultProps.color)).toEqual(true);
-    expect(component.hasClass("disabled")).toEqual(false);
-    expect(component.hasClass("hover")).toEqual(false);
-    expect(component.hasClass(defaultProps.size)).toEqual(true);
-    expect(component.hasClass(defaultProps.variant)).toEqual(true);
-    expect(component.childAt(0).name()).toEqual("span");
-
-    expect(toJson(wrapper)).toMatchSnapshot();
-});
+      wrapper.find("Chip").simulate("click");
+      expect(handler).toHaveBeenCalledTimes(1);
+    });
 ```
 
 ### context Blocks
