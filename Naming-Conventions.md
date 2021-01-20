@@ -18,7 +18,8 @@ describe("<Chip>", () => {
     });
 });
 ```
-!!! do we want this If there are many tests under a particular scenario, `describe` blocks can also help group them together. A typical name for these `describe` blocks may look like "when there is ..." or "when something is ..." and right after these blocks, there may often be an inverse case "when there is not ..." or "when something is not ..."
+#!!! do we want this
+If there are many tests under a particular scenario, `describe` blocks can also help group them together. A typical name for these `describe` blocks may look like "when there is ..." or "when something is ..." and right after these blocks, there may often be an inverse case "when there is not ..." or "when something is not ..."
 ```js
 describe("when something is ...", () => {});
 describe("when something is not ...", () => {});
