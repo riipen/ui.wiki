@@ -18,11 +18,13 @@ describe("<Chip>", () => {
     });
 });
 ```
-
-# Context.
-`context` blocks can help group tests under a particular scenario. A typical name for `context` blocks may look like "when there is ..." or "when something is ..." 
-
-Right after these blocks, there may also be an inverse case "when there is not ..." or "when something is not ..."
+`describe` blocks can also help group tests under a particular scenario. A typical name for these `describe` blocks may look like "when there is ..." or "when something is ..." and right after these blocks, there may often be an inverse case "when there is not ..." or "when something is not ..."
+```js
+describe("when there is ...", () => {});
+describe("when there is not ...", () => {});
+describe("when something is ...", () => {});
+describe("when something is not ...", () => {});
+```
 
 # It.
 Use third person in the present tense. Each `it` block should address one affect or behaviour under a certain scenario or condition. Name each `it` block by the behaviour that it asserts with a declarative statement.
