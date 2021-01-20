@@ -28,7 +28,7 @@ An it block is a test case. Structure `it` blocks by following these conventions
 
 ```javascript
 // bad example
-it("invokes onClick handler when clicked", () => {
+it('invokes onClick handler when clicked', () => {
   const handler = jest.fn();
   const wrapper = mount(<Chip onClick={handler} />);
   wrapper.find("Chip").simulate("click");
