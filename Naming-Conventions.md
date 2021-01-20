@@ -15,10 +15,10 @@ describe('<Chip>', () => {
 });
 ```
 ### !!! TBD do we want this... [kent](https://kentcdodds.com/blog/avoid-nesting-when-youre-testing) doesnt like this
-If there are many tests under a particular scenario, `describe` blocks can also help group them together. A typical name for these `describe` blocks may look like "when there is ..." or "when something is ..." and right after these blocks, there may often be an inverse case "when there is not ..." or "when something is not ..."
+If there are many tests under a particular scenario, `describe` blocks can also help group them together. A typical name for these `describe` blocks may look like 'when there is ...' or 'when something is ...' and right after these blocks, there may often be an inverse case 'when there is not ...' or 'when something is not ...'
 ```js
-describe("when something is ...", () => {});
-describe("when something is not ...", () => {});
+describe('when something is ...', () => {});
+describe('when something is not ...', () => {});
 ```
 
 ## It
@@ -35,6 +35,6 @@ When two tests are inverses of each other, the naming should reflect that. We wa
 * Does it work given a good value
 * Does it work given a bad value
 ```js
-it("sets color class name with a valid color", () => {});
-it("gives an error when given an invalid color", () => {});
+it('sets color class name with a valid color', () => {});
+it('gives an error when given an invalid color', () => {});
 ```
