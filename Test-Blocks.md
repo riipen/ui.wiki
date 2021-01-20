@@ -5,7 +5,7 @@ Naming conventions are important for how the tests are organized. Below are desc
 Describe blocks are methods used for grouping any number of tests, which are run via **it** or **test** methods. 
 
 The format of a describe block is as follows:
-```
+```javascript
 describe("name of describe block test", () => {
     it("name of it block test", () => {
         test body
@@ -27,7 +27,7 @@ An it block is a test case. Structure `it` blocks by following these conventions
 2. Test action(s) all together
 3. Test assertions all together
 
-```
+```javascript
 // bad example
 it("invokes onClick handler when clicked", () => {
       const handler = jest.fn();
