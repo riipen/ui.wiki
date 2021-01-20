@@ -1,9 +1,9 @@
-## Test Block Layout
-
 **tl;dr**
 - describe blocks are used to group tests related to an object/component
 - it blocks are used for individual tests
 - context blocks are used within describe blocks to group a number of related it blocks
+
+## Test Block Layout
 
 Naming conventions are important for how the tests are organized. Below are descriptions of the different test block types:
 
