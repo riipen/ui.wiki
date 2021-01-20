@@ -4,7 +4,7 @@ Use the assemble, act, assert pattern for writing good tests. Try to have each t
 We only use `mount` for our tests, no `shallow` rendering.
 
 
-## An example that tests the Chip component
+# An example that tests the Chip component
 
 ```js
 import { mount } from "enzyme";
