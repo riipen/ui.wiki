@@ -6,16 +6,16 @@ Code block types are important for how the tests are organized. Below are descri
 
 The format of a describe block is as follows:
 ```javascript
-describe("name of describe block test", () => {
-    it("name of it block test", () => {
-        test body
-    });
-     it("name of it block test", () => {
-        test body
-    });
-     it("name of it block test", () => {
-        test body
-    });
+describe('name of describe block test', () => {
+  it('name of it block test', () => {
+    test body
+  });
+  it('name of it block test', () => {
+    test body
+  });
+  it('name of it block test', () => {
+    test body
+  });
 });
 ```
 
@@ -29,19 +29,19 @@ An it block is a test case. Structure `it` blocks by following these conventions
 ```javascript
 // bad example
 it("invokes onClick handler when clicked", () => {
-      const handler = jest.fn();
-      const wrapper = mount(<Chip onClick={handler} />);
-      wrapper.find("Chip").simulate("click");
-      expect(handler).toHaveBeenCalledTimes(1);
-    });
+  const handler = jest.fn();
+  const wrapper = mount(<Chip onClick={handler} />);
+  wrapper.find("Chip").simulate("click");
+  expect(handler).toHaveBeenCalledTimes(1);
+});
 
 // good example
-it("invokes onClick handler when clicked", () => {
-      const handler = jest.fn();
+it('invokes onClick handler when clicked', () => {
+  const handler = jest.fn();
 
-      const wrapper = mount(<Chip onClick={handler} />);
+  const wrapper = mount(<Chip onClick={handler} />);
 
-      wrapper.find("Chip").simulate("click");
-      expect(handler).toHaveBeenCalledTimes(1);
-    });
+  wrapper.find("Chip").simulate("click");
+  expect(handler).toHaveBeenCalledTimes(1);
+});
 ```
