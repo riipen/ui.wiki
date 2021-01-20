@@ -1,8 +1,8 @@
 Naming conventions are important for how the tests are organized. Below are descriptions of the different test block types:
 
-### describe Blocks
+### Describe Blocks
 
-Describe blocks are methods used for grouping any number of tests, which are run via **it** or **test** methods. 
+Describe blocks are methods used for grouping any number of tests, which are run via `it` or `test` methods. 
 
 The format of a describe block is as follows:
 ```javascript
@@ -19,8 +19,7 @@ describe("name of describe block test", () => {
 });
 ```
 
-
-### it Blocks
+### It Blocks
 
 An it block is a test case. Structure `it` blocks by following these conventions, where each step is separated by one blank line: 
 1. Test setup all together
@@ -46,14 +45,3 @@ it("invokes onClick handler when clicked", () => {
       expect(handler).toHaveBeenCalledTimes(1);
     });
 ```
-
-### context Blocks
-
-Context blocks function the same as describe blocks, but they are used for different purposes. Describe indicates what you are testing, whereas context indicates a special set of effects that are being tested. 
-
-Context blocks are used inside of describe blocks to group a particular set of it blocks.
-
-**tl;dr**
-- describe blocks are used to group tests related to an object/component
-- it blocks are used for individual tests
-- context blocks are used within describe blocks to group a number of related it blocks
