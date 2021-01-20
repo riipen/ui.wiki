@@ -2,7 +2,7 @@
 Name the test file `Component.test.jsx`, which lives right beside the `Component.jsx` file that it is testing.
 
 # Describe. 
-All tests for a single component should live inside a `describe` block. This can then be broken down into smaller sections.
+All tests for a single component should live inside a `describe` block, named by the component that it is testing. This can then be broken down into smaller sections. There should be a smaller `describe` section for each prop, event, and any other features.
 ```js
 describe("<Chip>", () => {
     // all tests for the Chip component are in here
