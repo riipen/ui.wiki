@@ -8,23 +8,23 @@ Common use scenarios:
 
 The example below uses [`Sinon.JS`](https://sinonjs.org/releases/latest/stubs/) stub API:
 ```javascript
-import React from "react";
-import { render } from "@testing-library/react";
-import "jest-dom/extend-expect";
+import React from 'react';
+import { render } from '@testing-library/react';
+import 'jest-dom/extend-expect';
 
-import sinon from "sinon";
-import * as ToStubComponent from "./to-stub-component";
-import { App } from "./app";
+import sinon from 'sinon';
+import * as ToStubComponent from './to-stub-component';
+import { App } from './app';
 
-describe("Sinon stub", function() {
+describe('Sinon stub', function() {
   beforeAll(function() {
-    sinon.stub(ToStubComponent, "default").returns(<div>A stub</div>);
+    sinon.stub(ToStubComponent, 'default').returns(<div>A stub</div>);
   });
 
-  it("basic React components", function() {
+  it('basic React components', function() {
     const { container } = render(<App />);
 
-    expect(container).toHaveTextContent("A stub");
+    expect(container).toHaveTextContent('A stub');
   });
 });
 ```
