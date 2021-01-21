@@ -14,8 +14,10 @@ describe('<Chip>', () => {
   });
 });
 ```
-### !!! TBD do we want this... [kent](https://kentcdodds.com/blog/avoid-nesting-when-youre-testing) doesnt like this
-If there are many tests under a particular scenario, `describe` blocks can also help group them together. A typical name for these `describe` blocks may look like 'when there is ...' or 'when something is ...' and right after these blocks, there may often be an inverse case 'when there is not ...' or 'when something is not ...'
+
+If there are many tests under a particular scenario, `describe` blocks can also help group them together. A typical name for these `describe` blocks may look like 'when there is ...' or 'when something is ...' and right after these blocks, there may often be an inverse case 'when there is not ...' or 'when something is not ...' 
+
+However, do this only when it makes things easier. [Here](https://kentcdodds.com/blog/avoid-nesting-when-youre-testing) , Kent Dodds explains how it could make things not.
 ```js
 describe('when something is ...', () => {});
 describe('when something is not ...', () => {});
