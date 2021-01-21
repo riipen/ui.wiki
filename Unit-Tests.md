@@ -7,11 +7,10 @@ The goal of writing tests is to make sure a user will be able to use the applica
 * Other interactive features
 * Expected errors given something illegal
 
-
 ## What we don't unit test
 * Implementation details that don't affect user functionality
 * Things that we didn't create, like anything third-party
 
 ### Helpful articles:
 - [How to know what to test](https://kentcdodds.com/blog/how-to-know-what-to-test)
-
+- [What not to test](https://kentcdodds.com/blog/testing-implementation-details)
