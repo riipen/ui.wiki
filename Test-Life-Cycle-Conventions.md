@@ -9,16 +9,13 @@ These functions have slightly difference purposes.
 For further info on these function, visit [Jest's](https://jestjs.io/docs/en/api) resources.
 
 ```js
-describe("test block", () => {
-    before(() => {    
-    });
+describe('test block', () => {
+  before(() => {});
 
-    beforeEach(() => {   
-    });
+  beforeEach(() => {});
 
-    it("test1", () => {
-    }); 
-  });
+  it('test1', () => {}); 
+});
 ```
 
 ### After and AfterEach
