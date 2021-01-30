@@ -26,20 +26,28 @@ describe('<Chip>', () => {
 
   describe('default props', () => {
     it('sets correct default props', () => {
-      const defaultProps = new Chip().type.defaultProps;
+       const defaultProps = new Chip().type.defaultProps;
 
       const wrapper = mount(<Chip />);
 
-      const component = wrapper.find('Chip').childAt(0);
-      expect(component.name()).toEqual('div');
-      expect(component.hasClass(defaultProps.color)).toEqual(true);
-      expect(component.hasClass('disabled')).toEqual(false);
-      expect(component.hasClass('hover')).toEqual(false);
-      expect(component.hasClass(defaultProps.size)).toEqual(true);
-      expect(component.hasClass(defaultProps.variant)).toEqual(true);
-      expect(component.childAt(0).name()).toEqual('span');
+      const component = wrapper.find("Chip");
+      expect(component.childAt(0).name()).toEqual("div");
+      expect(component.props().color).toEqual(defaultProps.color);
+      expect(component.props().disabled).toEqual(defaultProps.disabled);
+      expect(component.props().hover).toEqual(defaultProps.hover);
+      expect(component.props().size).toEqual(defaultProps.size);
+      expect(component.props().variant).toEqual(defaultProps.variant);
 
       expect(toJson(wrapper)).toMatchSnapshot();
+    });
+
+   it("appends higher order values to default classes prop with withClass decorator", () => {
+      const wrapper = mount(<Chip />);
+
+      expect(wrapper.find("Chip").props().classes).toEqual([
+        "riipen",
+        "riipen-chip"
+      ]);
     });
   });
 
